@@ -2,7 +2,10 @@
 :root{color-scheme:light;--c:#0b6e8a;--d:#0b3c5d;--bg:#f6f9fa}
 *{box-sizing:border-box}
 body{margin:0;font-family:"Hiragino Kaku Gothic ProN","Noto Sans JP","Yu Gothic",sans-serif;color:#222;background:var(--bg);line-height:1.8;font-size:16px}
-header.top{background:var(--d);color:#fff;padding:10px 16px;position:sticky;top:0;z-index:5}
+header.top{background:var(--d);color:#fff;padding:10px 16px;position:sticky;top:0;z-index:5;white-space:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch}
+@media(max-height:500px){header.top{position:static}}
+.s{display:none}details.qa .cat{white-space:nowrap}
+@media(max-width:600px){.l{display:none}.s{display:inline}header.top a{margin-right:11px}body{font-size:15.5px}main{padding:16px 14px 50px}h1{font-size:21px}h2{font-size:17px}table{font-size:13px}th,td{padding:5px}.draft{font-size:12px}}
 header.top a{color:#fff;text-decoration:none;margin-right:14px;font-size:14px;white-space:nowrap}
 header.top .t{font-weight:700;margin-right:18px}
 .draft{background:#fff3cd;color:#7a5b00;text-align:center;font-size:13px;padding:6px}
@@ -35,7 +38,7 @@ mark{background:#ffe58a}
 .genko .ch{font-weight:700;color:var(--d);margin-top:18px;font-size:17px}
 .genko .cap{font-weight:700;margin-top:10px}
 @media print{header.top,.draft{display:none}main{max-width:none}}
-</style></head><body><header class="top"><a class="t" href="index.html">あおぞら会</a><a href="index.html">目次</a><a href="kaisoku.html">会則・細則（草案）</a><a href="handbook.html">解説ハンドブック</a><a href="qa.html">Q&A検索</a><a href="minaoshi.html">見直しが必要だった点</a><a href="genkaisoku.html">現会則</a></header><div class="draft">草案です（2026年12月時点）。臨時総会までに内容が変わることがあります。</div><main><div class="toc"><a href="#このハンドブックの読み方">このハンドブックの読み方</a>　/　<a href="#まず知っておきたい言葉">まず知っておきたい言葉</a>　/　<a href="#ひと目でわかるこれまでとこれから">ひと目でわかる「これまで」と「これから」</a>　/　<a href="#あおぞら会が大切にしていること">あおぞら会が大切にしていること</a>　/　<a href="#なぜ変えるのかこれまでの経緯">なぜ変えるのか（これまでの経緯）</a>　/　<a href="#第１章-会則の解説第１条第８条">第１章　会則の解説（第１条〜第８条）</a>　/　<a href="#第２章-細則の解説第９条第18条">第２章　細則の解説（第９条〜第18条）</a>　/　<a href="#第３章-附則の解説切り替えのときの決まり">第３章　附則の解説（切り替えのときの決まり）</a>　/　<a href="#事務局員になった方へ">事務局員になった方へ</a>　/　<a href="#よくある質問">よくある質問</a></div><h1 id="あおぞら会-会則細則-解説ハンドブック">あおぞら会 会則・細則 解説ハンドブック</h1>
+</style></head><body><header class="top"><a class="t" href="index.html">あおぞら会</a><a href="index.html"><span class="l">目次</span><span class="s">目次</span></a><a href="kaisoku.html"><span class="l">会則・細則（草案）</span><span class="s">草案</span></a><a href="handbook.html"><span class="l">解説ハンドブック</span><span class="s">解説</span></a><a href="qa.html"><span class="l">Q&A検索</span><span class="s">Q&A</span></a><a href="minaoshi.html"><span class="l">見直しが必要だった点</span><span class="s">見直し</span></a><a href="genkaisoku.html"><span class="l">現会則</span><span class="s">現会則</span></a></header><div class="draft">草案です（2026年12月時点）。臨時総会までに内容が変わることがあります。</div><main><h1 id="あおぞら会-会則細則-解説ハンドブック">あおぞら会 会則・細則 解説ハンドブック</h1><div class="toc"><a href="#このハンドブックの読み方">このハンドブックの読み方</a>　/　<a href="#まず知っておきたい言葉">まず知っておきたい言葉</a>　/　<a href="#ひと目でわかるこれまでとこれから">ひと目でわかる「これまで」と「これから」</a>　/　<a href="#あおぞら会が大切にしていること">あおぞら会が大切にしていること</a>　/　<a href="#なぜ変えるのかこれまでの経緯">なぜ変えるのか（これまでの経緯）</a>　/　<a href="#第１章-会則の解説第１条第８条">第１章　会則の解説（第１条〜第８条）</a>　/　<a href="#第２章-細則の解説第９条第18条">第２章　細則の解説（第９条〜第18条）</a>　/　<a href="#第３章-附則の解説切り替えのときの決まり">第３章　附則の解説（切り替えのときの決まり）</a>　/　<a href="#事務局員になった方へ">事務局員になった方へ</a>　/　<a href="#よくある質問">よくある質問</a></div>
 
 <p>はじめて会則を読む方へ　／　2027年4月1日施行予定の会則・細則（草案）にあわせた解説（2026年12月15日版）</p>
 <h2 id="このハンドブックの読み方">このハンドブックの読み方</h2>
@@ -66,7 +69,7 @@ mark{background:#ffe58a}
 <p><strong>くわしく</strong>　「（旧引津小学校PTA）」とつけているのは、PTAの続きの会であることをはっきりさせるためです。事務所は学校の中にありますが、あおぞら会は学校の組織ではなく、保護者と先生方が自主的に運営する団体です。会のお金や備品は会員全員の共有の財産で、口座などは会の名前で持ちます（第１条の２）。</p>
 <p><strong>Q　名前を変えることはできますか？</strong> A　できます。名前は会則に書かれているので、会員採決（第７条の２）で可決されれば変えられます。</p>
 <h3 id="第２条-会の目的">第２条　会の目的</h3>
-<p><strong>ひとことで</strong>　会員の自主的な提案と参加による活動と、学校や地域の活動の支援を通じて、子どもたちの健やかな成長と安全を見守ることが、この会の目的です。</p>
+<p><strong>ひとことで</strong>　会員の自主的な提案と参加による活動と、学校や地域の活動に会員が参加しやすくなるような支援（募集のお知らせを会員にお届けすること。第４条）を通じて、子どもたちの健やかな成長と安全を見守ることが、この会の目的です。</p>
 <p><strong>くわしく</strong>　活動で「これをやっていいのかな？」と迷ったときは、この目的に照らして考えてください。「学校や地域の活動への参加・協力になるか」「子どもの成長や安全につながるか」のどちらかにあてはまれば、この会の活動として行えます。特定の政治活動・宗教活動・お金もうけのための活動は、目的の外なので行えません。</p>
 <p><strong>Q　「地域の活動の支援」とは、どんなことですか？</strong> A　引津振興協議会など地域の団体が開く行事や活動（すもう大会、三世代ふれあい祭り（あおぞらフェスタ）、文化祭、青パト（青色防犯パトロール）の巡回など）に、参加したい人がボランティアとして参加・協力することなどです。参加は一人ひとりの自由で、会員だから参加しなければならない、ということはありません。行事や活動を主催し、参加者を募るのは地域の団体です。あおぞら会は、主催する方から声をかけていただければ、募集のお知らせを会員にお届けします。ここでいう「支援」は、このお知らせのお手伝いのことで（第４条３号）、会として費用や人手、役員をお出しするものではありません。参加したい方と行事をつなぐ役を大切にしていきます。</p>
 <h3 id="第２条の２-すべての子どもたちのために受益の原則">第２条の２　すべての子どもたちのために（受益の原則）</h3>

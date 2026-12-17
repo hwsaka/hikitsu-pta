@@ -2,7 +2,10 @@
 :root{color-scheme:light;--c:#0b6e8a;--d:#0b3c5d;--bg:#f6f9fa}
 *{box-sizing:border-box}
 body{margin:0;font-family:"Hiragino Kaku Gothic ProN","Noto Sans JP","Yu Gothic",sans-serif;color:#222;background:var(--bg);line-height:1.8;font-size:16px}
-header.top{background:var(--d);color:#fff;padding:10px 16px;position:sticky;top:0;z-index:5}
+header.top{background:var(--d);color:#fff;padding:10px 16px;position:sticky;top:0;z-index:5;white-space:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch}
+@media(max-height:500px){header.top{position:static}}
+.s{display:none}details.qa .cat{white-space:nowrap}
+@media(max-width:600px){.l{display:none}.s{display:inline}header.top a{margin-right:11px}body{font-size:15.5px}main{padding:16px 14px 50px}h1{font-size:21px}h2{font-size:17px}table{font-size:13px}th,td{padding:5px}.draft{font-size:12px}}
 header.top a{color:#fff;text-decoration:none;margin-right:14px;font-size:14px;white-space:nowrap}
 header.top .t{font-weight:700;margin-right:18px}
 .draft{background:#fff3cd;color:#7a5b00;text-align:center;font-size:13px;padding:6px}
@@ -35,7 +38,7 @@ mark{background:#ffe58a}
 .genko .ch{font-weight:700;color:var(--d);margin-top:18px;font-size:17px}
 .genko .cap{font-weight:700;margin-top:10px}
 @media print{header.top,.draft{display:none}main{max-width:none}}
-</style></head><body><header class="top"><a class="t" href="index.html">あおぞら会</a><a href="index.html">目次</a><a href="kaisoku.html">会則・細則（草案）</a><a href="handbook.html">解説ハンドブック</a><a href="qa.html">Q&A検索</a><a href="minaoshi.html">見直しが必要だった点</a><a href="genkaisoku.html">現会則</a></header><div class="draft">草案です（2026年12月時点）。臨時総会までに内容が変わることがあります。</div><main><h1>引津小学校PTA 会則・細則（現会則）</h1><p class="meta">今の引津小学校PTAの会則・細則です。元の表計算ファイルから文字を写したもので、表の部分は読みにくいことがあります。</p><div class="genko">
+</style></head><body><header class="top"><a class="t" href="index.html">あおぞら会</a><a href="index.html"><span class="l">目次</span><span class="s">目次</span></a><a href="kaisoku.html"><span class="l">会則・細則（草案）</span><span class="s">草案</span></a><a href="handbook.html"><span class="l">解説ハンドブック</span><span class="s">解説</span></a><a href="qa.html"><span class="l">Q&A検索</span><span class="s">Q&A</span></a><a href="minaoshi.html"><span class="l">見直しが必要だった点</span><span class="s">見直し</span></a><a href="genkaisoku.html"><span class="l">現会則</span><span class="s">現会則</span></a></header><div class="draft">草案です（2026年12月時点）。臨時総会までに内容が変わることがあります。</div><main><h1>引津小学校PTA 会則・細則（現会則）</h1><p class="meta">今の引津小学校PTAの会則・細則です。元の表計算ファイルから文字を写したもので、表の部分は読みにくいことがあります。</p><div class="genko">
 <h2>会則</h2>
 <p>引津小学校PTA　会則</p>
 <p class="ch">第１章　総則</p>

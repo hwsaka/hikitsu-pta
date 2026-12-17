@@ -2,7 +2,10 @@
 :root{color-scheme:light;--c:#0b6e8a;--d:#0b3c5d;--bg:#f6f9fa}
 *{box-sizing:border-box}
 body{margin:0;font-family:"Hiragino Kaku Gothic ProN","Noto Sans JP","Yu Gothic",sans-serif;color:#222;background:var(--bg);line-height:1.8;font-size:16px}
-header.top{background:var(--d);color:#fff;padding:10px 16px;position:sticky;top:0;z-index:5}
+header.top{background:var(--d);color:#fff;padding:10px 16px;position:sticky;top:0;z-index:5;white-space:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch}
+@media(max-height:500px){header.top{position:static}}
+.s{display:none}details.qa .cat{white-space:nowrap}
+@media(max-width:600px){.l{display:none}.s{display:inline}header.top a{margin-right:11px}body{font-size:15.5px}main{padding:16px 14px 50px}h1{font-size:21px}h2{font-size:17px}table{font-size:13px}th,td{padding:5px}.draft{font-size:12px}}
 header.top a{color:#fff;text-decoration:none;margin-right:14px;font-size:14px;white-space:nowrap}
 header.top .t{font-weight:700;margin-right:18px}
 .draft{background:#fff3cd;color:#7a5b00;text-align:center;font-size:13px;padding:6px}
@@ -35,7 +38,7 @@ mark{background:#ffe58a}
 .genko .ch{font-weight:700;color:var(--d);margin-top:18px;font-size:17px}
 .genko .cap{font-weight:700;margin-top:10px}
 @media print{header.top,.draft{display:none}main{max-width:none}}
-</style></head><body><header class="top"><a class="t" href="index.html">あおぞら会</a><a href="index.html">目次</a><a href="kaisoku.html">会則・細則（草案）</a><a href="handbook.html">解説ハンドブック</a><a href="qa.html">Q&A検索</a><a href="minaoshi.html">見直しが必要だった点</a><a href="genkaisoku.html">現会則</a></header><div class="draft">草案です（2026年12月時点）。臨時総会までに内容が変わることがあります。</div><main><div class="toc"><a href="#会則">会則</a>　/　<a href="#細則">細則</a>　/　<a href="#附則">附則</a></div><h1 id="あおぞら会旧引津小学校pta-会則細則草案">あおぞら会（旧引津小学校PTA） 会則・細則（草案）</h1>
+</style></head><body><header class="top"><a class="t" href="index.html">あおぞら会</a><a href="index.html"><span class="l">目次</span><span class="s">目次</span></a><a href="kaisoku.html"><span class="l">会則・細則（草案）</span><span class="s">草案</span></a><a href="handbook.html"><span class="l">解説ハンドブック</span><span class="s">解説</span></a><a href="qa.html"><span class="l">Q&A検索</span><span class="s">Q&A</span></a><a href="minaoshi.html"><span class="l">見直しが必要だった点</span><span class="s">見直し</span></a><a href="genkaisoku.html"><span class="l">現会則</span><span class="s">現会則</span></a></header><div class="draft">草案です（2026年12月時点）。臨時総会までに内容が変わることがあります。</div><main><h1 id="あおぞら会旧引津小学校pta-会則細則草案">あおぞら会（旧引津小学校PTA） 会則・細則（草案）</h1><div class="toc"><a href="#会則">会則</a>　/　<a href="#細則">細則</a>　/　<a href="#附則">附則</a></div>
 
 <p>通称：あおぞら会　／　施行日：2027年4月1日</p>
 <p>本会の運営は「事務局」が担います。事務局は事務長1名・会計係1名で構成し、必要に応じてサポート事務員が手伝います。</p>
@@ -45,7 +48,7 @@ mark{background:#ffe58a}
 <h3 id="第１条の２財産と名義">第１条の２（財産と名義）</h3>
 <p>本会の資産は会員全員の共有とし、個々の会員が持ち分の分配を求めることはできない。口座、保険その他の契約の名義は本会の名称とし、代表者として事務長の氏名を添えることができる。</p>
 <h3 id="第２条目的">第２条（目的）</h3>
-<p>本会は、会員の自主的な提案と参加による活動を通じて、また学校や地域の活動を支援することにより、児童の健やかな成長と安全を見守ることを目的とする。</p>
+<p>本会は、会員の自主的な提案と参加による活動を通じて、また学校や地域の活動に会員が参加しやすくなるよう支援することにより（第４条）、児童の健やかな成長と安全を見守ることを目的とする。</p>
 <h3 id="第２条の２受益の原則">第２条の２（受益の原則）</h3>
 <ol><li><p>本会の活動による受益は、引津小学校に在籍するすべての児童を対象とする。会員・非会員の別、または保護者の参加状況によって、児童が受け取る利益に差が生じる活動は行わない。</p></li><li><p>入学祝い・卒業記念品・修学旅行支援金・コサージュの配布など、特定の学年・児童のみを対象とする個別の給付・贈与は行わない。</p></li></ol>
 <h3 id="第３条会員">第３条（会員）</h3>
