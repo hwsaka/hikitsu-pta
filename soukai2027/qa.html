@@ -53,4 +53,4 @@ document.getElementById('list').innerHTML=r.map(x=>'<details class="qa"'+(ws.len
 document.getElementById('cats').innerHTML=cats.map(c=>'<button data-c="'+c+'"'+(c===cat?' class="on"':'')+'>'+c+'</button>').join('');
 document.getElementById('cats').onclick=e=>{const b=e.target.closest('button');if(!b)return;cat=b.dataset.c;document.querySelectorAll('#cats button').forEach(x=>x.classList.toggle('on',x===b));render()};
 document.getElementById('q').oninput=render;render();
-</script></body></html>
+</script><script data-goatcounter="https://hikitsu-aozora.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script></body></html>
